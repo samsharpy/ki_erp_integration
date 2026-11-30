@@ -22,9 +22,11 @@ fixtures = [
     }
 ]
 
+doctype_js = {"Sales Invoice": "public/js/sales_invoice.js"}
+
 doc_events = {
     "Sales Invoice": {
-        "validate": "ki_erp_integration.events.sales_invoice.calculate_custom_invoice_totals"
+        "validate": "ki_erp_integration.events.sales_invoice.calculate_custom_invoice_totals.calculate_custom_invoice_totals"
     }
 }
 # required_apps = []
