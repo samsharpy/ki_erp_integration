@@ -7,7 +7,26 @@ app_license = "mit"
 
 # Apps
 # ------------------
+fixtures = [
+    {
+        "doctype": "Custom Field",
+        "filters": [
+            ["module", "=", "Ki Erp Integration"]
+        ]
+    },
+    {
+        "doctype": "Client Script",
+        "filters": [
+            ["module", "=", "Ki Erp Integration"]
+        ]
+    }
+]
 
+doc_events = {
+    "Sales Invoice": {
+        "validate": "ki_erp_integration.events.sales_invoice.calculate_custom_invoice_totals"
+    }
+}
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
