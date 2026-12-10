@@ -1,5 +1,6 @@
 [
  {
+  "default_value": null,
   "doc_type": "Address",
   "docstatus": 0,
   "doctype": "Property Setter",
