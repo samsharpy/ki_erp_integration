@@ -26,7 +26,7 @@ doctype_js = {
     "Sales Invoice": "public/js/sales_invoice.js",
     "Purchase Receipt": "public/js/purchase_receipt.js",
     "Purchase Order": "public/js/purchase_order.js",
-    "Material Request": "public/js/material_request.js",
+    # "Material Request": "public/js/material_request.js",
     "Purchase Invoice": "public/js/purchase_invoice.js",
 }
 
