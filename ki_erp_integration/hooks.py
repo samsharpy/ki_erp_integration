@@ -19,6 +19,12 @@ fixtures = [
         "filters": [
             ["module", "=", "Ki Erp Integration"]
         ]
+    },
+    {
+        "doctype": "Property Setter",
+        "filters": [
+            ["module", "=", "Ki Erp Integration"]
+        ]
     }
 ]
 
@@ -33,6 +39,9 @@ doctype_js = {
 doc_events = {
     "Sales Invoice": {
         "validate": "ki_erp_integration.events.sales_invoice.calculate_custom_invoice_totals.calculate_custom_invoice_totals"
+    },
+    "Purchase Order": {
+        "validate": "ki_erp_integration.events.purchase_order.supplier_details.set_factory_address"
     }
 }
 # required_apps = []
